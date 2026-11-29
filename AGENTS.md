@@ -14,6 +14,8 @@ Physioshark studies how climate change affects newborn and juvenile reef sharks.
 
 Sister sites: [rummerlab.com](https://rummerlab.com), [jodierummer.com](https://jodierummer.com). Spell **RummerLab** with no space.
 
+Official logos (press/media kit) live on RummerLab at `https://rummerlab.com/media-kit#physioshark`; the footer and `public/llms.txt` link there. Update logos in the rummerlab-website repo, not here.
+
 Do not describe current fieldwork as based at CRIOBE. Historical CRIOBE mentions (founding, partners, team bios) may stay.
 
 ## Setup

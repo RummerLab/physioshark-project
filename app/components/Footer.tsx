@@ -88,6 +88,16 @@ export default function Footer() {
                   hello@physioshark.org
                 </a>
               </li>
+              <li>
+                <a
+                  href="https://rummerlab.com/media-kit#physioshark"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-white transition-colors"
+                >
+                  Media kit &amp; logos
+                </a>
+              </li>
             </ul>
           </div>
         </div>
