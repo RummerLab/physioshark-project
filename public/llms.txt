@@ -15,5 +15,6 @@ Fieldwork is now based on Mo'orea, French Polynesia, in collaboration with scien
 - [RummerLab](https://rummerlab.com/): Parent research laboratory website
 - [Dr. Jodie Rummer](https://jodierummer.com/): Personal site for the project lead
 - [science4reefs](https://www.science4reefs-cnrs.com/): Current fieldwork collaboration on Mo'orea, French Polynesia
+- [Media Kit](https://rummerlab.com/media-kit#physioshark): Official Physioshark logos and icon (colour and white, SVG/PNG) for press and partners, hosted in the RummerLab media kit
 - [Partners](https://physioshark.org/#partners): Supporting organizations and partners
 - [GitHub repository](https://github.com/RummerLab/Physioshark-Project): Source code for this website
