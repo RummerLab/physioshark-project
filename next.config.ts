@@ -74,6 +74,11 @@ const config: NextConfig = {
           permanent: true,
       },
       {
+          source: '/media',
+          destination: '/#media',
+          permanent: true,
+      },
+      {
           source: '/contact',
           destination: '/#contact',
           permanent: true,

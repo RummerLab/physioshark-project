@@ -3,6 +3,7 @@ import Hero from './components/Hero'
 import Mission from './components/Mission'
 import Projects from './components/Projects'
 import Publications from './components/Publications'
+import Media from './components/Media'
 import Team from './components/Team'
 import Socials from './components/Socials'
 import Contact from './components/Contact'
@@ -20,6 +21,7 @@ export default function Home() {
         <Mission />
         <Projects />
         <Publications />
+        <Media />
         <Team />
         <Socials />
         <Contact />

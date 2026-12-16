@@ -11,6 +11,7 @@ export default function Navbar() {
     { href: '#our-mission', label: 'Our Mission' },
     { href: '#projects', label: 'Our Projects' },
     { href: '#publications', label: 'Our Publications' },
+    { href: '#media', label: 'Media' },
     { href: '#team', label: 'Our Team' },
     { href: '#contact', label: 'Contact' }
   ]

@@ -8,6 +8,7 @@ Fieldwork is now based on Mo'orea, French Polynesia, in collaboration with scien
 - [Our Mission](https://physioshark.org/#our-mission): Mission to protect future generations of sharks under climate change
 - [Projects](https://physioshark.org/#projects): Research, community education, and ways to get involved
 - [Publications](https://physioshark.org/#publications): Scientific publications from the Physioshark research program
+- [Media](https://physioshark.org/#media): News and media coverage loaded from RummerLab `GET https://rummerlab.com/api/media?site=physioshark`
 - [Team](https://physioshark.org/#team): Project team members and researcher profiles
 - [Contact](https://physioshark.org/#contact): Contact form and project inquiries
 
